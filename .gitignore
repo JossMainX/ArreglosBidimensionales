@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+build/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Visual Studio Code
+.history/
+*.code-workspace
+
+# Others
+*.tmp
+*.bak
+*.swp
+*.db
